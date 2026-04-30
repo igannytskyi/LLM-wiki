@@ -1,0 +1,14 @@
+# Claude Code local overrides
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editor
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Temporary files
+*.tmp
+*.bak

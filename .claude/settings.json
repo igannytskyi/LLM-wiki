@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+
+  "permissions": {
+    "allow": [
+      "Read(raw/**)",
+      "Read(wiki/**)",
+      "Write(wiki/**)",
+      "Edit(wiki/**)",
+      "Bash(find wiki -name '*.md')",
+      "Bash(find raw -name '*.md')",
+      "Bash(find raw -name '*.pdf')",
+      "Bash(grep -r * wiki/)",
+      "Bash(grep * wiki/**)",
+      "Bash(wc -l wiki/log.md)",
+      "Bash(git status)",
+      "Bash(git add wiki/**)",
+      "Bash(git diff wiki/**)",
+      "Bash(git log --oneline *)"
+    ],
+    "deny": [
+      "Write(raw/**)",
+      "Edit(raw/**)",
+      "Bash(rm *)",
+      "Bash(git push *)",
+      "Bash(git reset *)"
+    ]
+  },
+
+  "env": {
+    "WIKI_DIR": "wiki",
+    "RAW_DIR": "raw"
+  }
+}
